@@ -42,7 +42,7 @@
     "gunzip-maybe": "^1.4.2",
     "log-update": "^8.0.0",
     "picocolors": "^1.1.1",
-    "semver": "^7.8.1",
+    "semver": "^7.8.6",
     "sisteransi": "^1.0.5",
     "sort-package-json": "^3.6.1",
     "tar-fs": "^3.1.2"
